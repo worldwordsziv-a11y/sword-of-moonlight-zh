@@ -88,7 +88,7 @@ sword-of-moonlight-zh/
 ├── games/                    # 19 款 SoM 游戏说明、手册与预览图
 ├── bonus/
 │   └── maleficia/            # 附赠作品 Maleficia 说明文档
-└── releases/                 # 本地 Release 打包暂存（已由 .gitignore 忽略，走 GitHub Releases 分发）
+└── releases/                 # Release 校验清单（安装包在 Releases 页面下载）
 ```
 
 ---
