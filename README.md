@@ -14,7 +14,7 @@
 
 1. **下载原版游戏**（[swordofmoonlight.com/games/](https://www.swordofmoonlight.com/games/)），放入 SOM 启动器的 `SoM Games` 目录。
 2. **先用 SOM 启动器打 `DDrawCompat` 兼容补丁**：选择 **`DDrawCompat`** 启动一次游戏，确认能进入画面后**关闭游戏**。
-3. **再打汉化补丁**：运行对应补丁 `.exe`，选择游戏目录点击 **「安装汉化」**。打完汉化后请勿再用启动器重覆盖 `GAME.EXE`。
+3. **再打汉化补丁**：运行对应补丁 `.exe`，选择游戏目录点击 **「安装汉化」**，完成后照常通过 SOM 启动器或游戏主程序启动即可。
 
 > **📌 启动器版本说明**：
 > - **推荐使用同版本纯净启动器**：[Sword-of-Moonlight-Game-Launcher.rar（GitHub 直链）](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Sword-of-Moonlight-Game-Launcher.rar) ｜ [百度网盘备用分流](https://pan.baidu.com/s/1kn5JNUoHVDEcZBRurKfEDg?pwd=rt3a)（提取码：`rt3a`）
