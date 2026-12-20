@@ -90,3 +90,13 @@ sword-of-moonlight-zh/
 │   └── maleficia/            # 附赠作品 Maleficia 说明文档
 └── releases/                 # 本地 Release 打包暂存（已由 .gitignore 忽略，走 GitHub Releases 分发）
 ```
+
+---
+
+## 致谢与许可
+
+- **原版引擎与作品**：*Sword of Moonlight* 引擎与 *King's Field* 版权归 FromSoftware, Inc. 所有；各社区作品及 *Maleficia -Nekomimi's Field-* 版权归各自独立作者所有。
+- **启动器与兼容组件**：[Sword of Moonlight 社区](https://www.swordofmoonlight.com/how-to-play/)（Sword Master v1.2.1.0、DDrawCompatForSoM 等）。
+- **汉化制作**：[@worldwordsziv-a11y](https://github.com/worldwordsziv-a11y)（由 GPT 制作，Gemini 协助整理发布）。
+
+详细第三方许可见 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)，本项目原创文档采用 [MIT License](LICENSE)。
