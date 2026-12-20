@@ -1,0 +1,41 @@
+# Release binaries & archives (distributed via GitHub Releases, NEVER committed to Git)
+releases/*.exe
+releases/*.rar
+releases/*.zip
+releases/*.7z
+
+# Build / temporary artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Original / patched game binaries & assets (NEVER commit)
+*.exe
+*.EXE
+*.dll
+*.DLL
+*.som
+*.SOM
+*.dat
+*.DAT
+*.prm
+*.PRM
+*.pro
+*.PRO
+*.arm
+*.ARM
+*.lvt
+*.LVT
+*.avi
+*.AVI
+*.mp4
+*.MP4
+*.nma
+*.nmv
+*.otf
+*.ttf
+*.ttc
