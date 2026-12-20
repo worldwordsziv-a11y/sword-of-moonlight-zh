@@ -40,33 +40,33 @@
 
 ### 一、Sword of Moonlight 引擎游戏（19 款）
 
-| # | 游戏名称 | 补丁安装包文件名（Release） | 说明与预览 | 当前状态 |
-| :-: | :--- | :--- | :---: | :---: |
-| 1 | **King's Field (SoM Remake)**《国王密令》 | `KingsField-简体中文补丁-v1.exe` | [说明](games/kings-field/README.md) | 正式版 v1 |
-| 2 | **Ex Libris**《藏书铭》 | `ExLibris-ZH-v1.0.exe` | [说明](games/ex-libris/README.md) | 正式版 v1.0 |
-| 3 | **Heir of Granatyki**《格拉纳提基的继承者》 | `格拉纳提基的继承者-简体中文补丁.exe` | [说明](games/heir-of-granatyki/README.md) | GUI 正式版 |
-| 4 | **Return to Melanat**《重返梅拉纳特》 | `Melanat-ZH-T03.exe` | [说明](games/return-to-melanat/README.md) | 测试版 T03 |
-| 5 | **Dark Destiny 1.07**《黑暗命运》 | `Dark-Destiny-ZH-T02.exe` | [说明](games/dark-destiny/README.md) | 测试版 T02 |
-| 6 | **Diadem of Maunstraut 1.41**《蒙斯特劳特之冠》 | `Diadem-1.41-ZH-0.1-test.exe` | [说明](games/diadem-of-maunstraut/README.md) | 测试版 0.1 |
-| 7 | **Bane of Oakenshade 2.3**《橡荫之祸》 | `Bane-2.3-ZH-0.1-test.exe` | [说明](games/bane-of-oakenshade/README.md) | 测试版 0.1 |
-| 8 | **Below The Oak 1.1**《橡树之下》 | `Below-The-Oak-1.1-ZH-0.1-test.exe` | [说明](games/below-the-oak/README.md) | 测试版 0.1 |
-| 9 | **Beneath The Tyrant 1.3**《暴君之下》 | `Beneath-The-Tyrant-1.3-ZH-0.1-test.exe` | [说明](games/beneath-the-tyrant/README.md) | 测试版 0.1 |
-| 10 | **Angel Tower**《天使之塔》 | `天使之塔_简体中文补丁_v1.0.exe` | [说明](games/angel-tower/README.md) | v1.0-fix1 |
-| 11 | **Berserker**《狂战士》 | `Berserker_简体中文补丁_v1.0.exe` | [说明](games/berserker/README.md) | 正式版 v1.0 |
-| 12 | **Grand Croce**《大十字》 | `GrandCroce_简体中文补丁_v1.0.exe` | [说明](games/grand-croce/README.md) | 正式版 v1.0 |
-| 13 | **The Tower of Babel 1.03**《巴别塔》 | `Babel_简体中文补丁_v1.0.exe` | [说明](games/tower-of-babel/README.md) | 正式版 v1.0 |
-| 14 | **Hearts Collide**《心灵碰撞》 | `HeartsCollide_简体中文汉化.exe` | [说明](games/hearts-collide/README.md) | 正式版 v1.1 |
-| 15 | **Fall of Verdite**《维迪特的陨落》 | `FallOfVerdite_简体中文汉化.exe` | [说明](games/fall-of-verdite/README.md) | 正式版 v1.0 |
-| 16 | **Mystic: Prelude**《秘术师：序章》 | `MysticPrelude_简体中文汉化.exe` | [说明](games/mystic-prelude/README.md) | 正式版 v1.0 |
-| 17 | **Neo Under**《新地底》 | `NeoUnder-简体中文补丁-v1.exe` | [说明](games/neo-under/README.md) | 正式版 v1.1 |
-| 18 | **Trismegistus（原版）**《特里斯墨吉斯忒斯》 | `Trismegistus-ZH.exe` | [说明](games/trismegistus/README.md) | 正式版（附中文手册） |
-| 19 | **REgret 1.2** | `REgret-1.2-ZH.exe` | [说明](games/regret/README.md) | 正式版 |
+| # | 游戏名称 | 补丁安装包文件名（Release） | 说明与预览 |
+| :-: | :--- | :--- | :---: |
+| 1 | **King's Field (SoM Remake)**《国王密令》 | `KingsField-简体中文补丁-v1.exe` | [说明](games/kings-field/README.md) |
+| 2 | **Ex Libris**《藏书铭》 | `ExLibris-ZH-v1.0.exe` | [说明](games/ex-libris/README.md) |
+| 3 | **Heir of Granatyki**《格拉纳提基的继承者》 | `格拉纳提基的继承者-简体中文补丁.exe` | [说明](games/heir-of-granatyki/README.md) |
+| 4 | **Return to Melanat**《重返梅拉纳特》 | `Melanat-ZH-T03.exe` | [说明](games/return-to-melanat/README.md) |
+| 5 | **Dark Destiny 1.07**《黑暗命运》 | `Dark-Destiny-ZH-T02.exe` | [说明](games/dark-destiny/README.md) |
+| 6 | **Diadem of Maunstraut 1.41**《蒙斯特劳特之冠》 | `Diadem-1.41-ZH-0.1-test.exe` | [说明](games/diadem-of-maunstraut/README.md) |
+| 7 | **Bane of Oakenshade 2.3**《橡荫之祸》 | `Bane-2.3-ZH-0.1-test.exe` | [说明](games/bane-of-oakenshade/README.md) |
+| 8 | **Below The Oak 1.1**《橡树之下》 | `Below-The-Oak-1.1-ZH-0.1-test.exe` | [说明](games/below-the-oak/README.md) |
+| 9 | **Beneath The Tyrant 1.3**《暴君之下》 | `Beneath-The-Tyrant-1.3-ZH-0.1-test.exe` | [说明](games/beneath-the-tyrant/README.md) |
+| 10 | **Angel Tower**《天使之塔》 | `天使之塔_简体中文补丁_v1.0.exe` | [说明](games/angel-tower/README.md) |
+| 11 | **Berserker**《狂战士》 | `Berserker_简体中文补丁_v1.0.exe` | [说明](games/berserker/README.md) |
+| 12 | **Grand Croce**《大十字》 | `GrandCroce_简体中文补丁_v1.0.exe` | [说明](games/grand-croce/README.md) |
+| 13 | **The Tower of Babel 1.03**《巴别塔》 | `Babel_简体中文补丁_v1.0.exe` | [说明](games/tower-of-babel/README.md) |
+| 14 | **Hearts Collide**《心灵碰撞》 | `HeartsCollide_简体中文汉化.exe` | [说明](games/hearts-collide/README.md) |
+| 15 | **Fall of Verdite**《维迪特的陨落》 | `FallOfVerdite_简体中文汉化.exe` | [说明](games/fall-of-verdite/README.md) |
+| 16 | **Mystic: Prelude**《秘术师：序章》 | `MysticPrelude_简体中文汉化.exe` | [说明](games/mystic-prelude/README.md) |
+| 17 | **Neo Under**《新地底》 | `NeoUnder-简体中文补丁-v1.exe` | [说明](games/neo-under/README.md) |
+| 18 | **Trismegistus（原版）**《特里斯墨吉斯忒斯》 | `Trismegistus-ZH.exe` | [说明](games/trismegistus/README.md) |
+| 19 | **REgret 1.2** | `REgret-1.2-ZH.exe` | [说明](games/regret/README.md) |
 
 ### 二、附赠作品（非 SoM 引擎，无需 SOM 启动器）
 
-| # | 游戏名称 | 补丁安装包文件名（Release） | 说明与预览 | 当前状态 |
-| :-: | :--- | :--- | :---: | :---: |
-| Bonus | **Maleficia -Nekomimi's Field-**《恶咒－猫耳的领域－》 | `Maleficia_简体中文补丁_v1.0.exe` | [说明](bonus/maleficia/README.md) | v1.0-fix1 |
+| # | 游戏名称 | 补丁安装包文件名（Release） | 说明与预览 |
+| :-: | :--- | :--- | :---: |
+| Bonus | **Maleficia -Nekomimi's Field-**《恶咒－猫耳的领域－》 | `Maleficia_简体中文补丁_v1.0.exe` | [说明](bonus/maleficia/README.md) |
 
 ---
 
