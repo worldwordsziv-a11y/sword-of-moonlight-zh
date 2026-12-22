@@ -1,4 +1,4 @@
-# REgret 1.2 简体中文汉化补丁
+# REgret 1.2《鹭国余恨》简体中文汉化补丁
 
 - **下载补丁**：[REgret-1.2-ZH.exe](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/REgret-1.2-ZH.exe)
 

@@ -53,7 +53,7 @@
 | 16 | **Mystic: Prelude**《秘术师：序章》 | [`MysticPrelude-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/MysticPrelude-ZH-v1.0.exe) | [说明](games/mystic-prelude/README.md) |
 | 17 | **Neo Under**《新地底》 | [`NeoUnder-ZH-v1.1.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/NeoUnder-ZH-v1.1.exe) | [说明](games/neo-under/README.md) |
 | 18 | **Trismegistus**《特里斯墨吉斯忒斯》 | [`Trismegistus-ZH.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Trismegistus-ZH.exe) | [说明](games/trismegistus/README.md) |
-| 19 | **REgret 1.2** | [`REgret-1.2-ZH.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/REgret-1.2-ZH.exe) | [说明](games/regret/README.md) |
+| 19 | **REgret 1.2**《鹭国余恨》 | [`REgret-1.2-ZH.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/REgret-1.2-ZH.exe) | [说明](games/regret/README.md) |
 | 20 | **Moratheia 2.1**《莫拉西亚》 | [`Moratheia-2.1-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Moratheia-2.1-ZH-v1.0.exe) | [说明](games/moratheia/README.md) |
 | 21 | **Reign v1.01**《王权》 | [`Reign-1.01-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Reign-1.01-ZH-v1.0.exe) | [说明](games/reign/README.md) |
 | 22 | **Lunacid – Tears of the Moon**《月下之癫：月之泪》（仅限 Steam 版） | [`LunacidTearsOfTheMoon-Steam-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/LunacidTearsOfTheMoon-Steam-ZH-v1.0.exe) | [说明](games/lunacid-tears-of-the-moon/README.md) |
