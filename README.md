@@ -1,11 +1,11 @@
 # Sword of Moonlight（月光大剑引擎）游戏简体中文汉化合集
 
 [![Release](https://img.shields.io/github/v/release/worldwordsziv-a11y/sword-of-moonlight-zh?style=flat-square)](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases)
-[![Patches](https://img.shields.io/badge/Patches-19%20SoM%20%2B%201%20Bonus-2EA44F?style=flat-square)](#补丁下载清单共-20-款)
+[![Patches](https://img.shields.io/badge/Patches-22%20SoM%20%2B%201%20Bonus-2EA44F?style=flat-square)](#补丁下载清单共-23-款)
 [![Launcher](https://img.shields.io/badge/Launcher-Sword%20Master%20v1.2.1.0%20%2B%20DDrawCompat-0078D6?style=flat-square)](#安装必读)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-> FromSoftware **Sword of Moonlight（月光大剑引擎）** 社区游戏简体中文汉化补丁合集（共 19 款 SoM 引擎游戏 + 1 款附赠作品）。
+> FromSoftware **Sword of Moonlight（月光大剑引擎）** 社区游戏简体中文汉化补丁合集（共 22 款 SoM 引擎游戏 + 1 款附赠作品）。
 > 本仓库与 Releases **不包含任何原版游戏本体**，原版游戏请前往 [Sword of Moonlight Games](https://www.swordofmoonlight.com/games/) 自行下载。
 
 ---
@@ -20,15 +20,18 @@
 > - **推荐使用同版本纯净启动器**：[Sword-of-Moonlight-Game-Launcher.rar（GitHub 直链）](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Sword-of-Moonlight-Game-Launcher.rar) ｜ [百度网盘备用分流](https://pan.baidu.com/s/1kn5JNUoHVDEcZBRurKfEDg?pwd=rt3a)（提取码：`rt3a`）
 > - 社区官网页面：[swordofmoonlight.com/how-to-play/](https://www.swordofmoonlight.com/how-to-play/)（官网新版启动器可能导致 `GAME.EXE` 哈希不匹配；若遇校验失败，请换用上方同版本启动器）。
 > - **备份与撤回**：安装时会自动备份原版文件（请保留游戏目录下的备份文件夹），如需还原，关闭游戏后再次运行同一补丁点击 **「撤回汉化」** 即可。
-> - **附赠作品例外**：`Maleficia -Nekomimi's Field-` 非 SoM 引擎，**无需经过 SOM 启动器**。
+> - **无需 SOM 启动器的例外**：
+>   - **`Lunacid – Tears of the Moon`《月下之癫：月之泪》**：**仅适用于 Steam 版本**，安装后直接通过 Steam 或 `GAME.EXE` 启动，无需 SOM 启动器。
+>   - **`Reign v1.01`《王权》**：自带 `Sealed Sword Stone.exe` 启动器，直接运行补丁安装即可。
+>   - **`Maleficia -Nekomimi's Field-`**（附赠）：非 SoM 引擎，无需 SOM 启动器。
 
 ---
 
-## 📦 补丁下载清单（共 20 款）
+## 📦 补丁下载清单（共 23 款）
 
 > 点击表格中的补丁文件名即可直接下载，完整校验值见 [`SHA256SUMS.txt`](SHA256SUMS.txt)。
 
-### 一、Sword of Moonlight 引擎游戏（19 款）
+### 一、Sword of Moonlight 引擎游戏（22 款）
 
 | # | 游戏名称 | 补丁直链下载 | 说明与预览 |
 | :-: | :--- | :--- | :---: |
@@ -51,6 +54,9 @@
 | 17 | **Neo Under**《新地底》 | [`NeoUnder-ZH-v1.1.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/NeoUnder-ZH-v1.1.exe) | [说明](games/neo-under/README.md) |
 | 18 | **Trismegistus**《特里斯墨吉斯忒斯》 | [`Trismegistus-ZH.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Trismegistus-ZH.exe) | [说明](games/trismegistus/README.md) |
 | 19 | **REgret 1.2** | [`REgret-1.2-ZH.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/REgret-1.2-ZH.exe) | [说明](games/regret/README.md) |
+| 20 | **Moratheia 2.1**《莫拉西亚》 | [`Moratheia-2.1-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Moratheia-2.1-ZH-v1.0.exe) | [说明](games/moratheia/README.md) |
+| 21 | **Reign v1.01**《王权》 | [`Reign-1.01-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Reign-1.01-ZH-v1.0.exe) | [说明](games/reign/README.md) |
+| 22 | **Lunacid – Tears of the Moon**《月下之癫：月之泪》（仅限 Steam 版） | [`LunacidTearsOfTheMoon-Steam-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/LunacidTearsOfTheMoon-Steam-ZH-v1.0.exe) | [说明](games/lunacid-tears-of-the-moon/README.md) |
 
 ### 二、附赠作品（非 SoM 引擎，无需 SOM 启动器）
 
@@ -85,7 +91,7 @@ sword-of-moonlight-zh/
 ├── CHANGELOG.md              # 版本更新日志
 ├── LICENSE                   # 本项目原创文档与脚本许可（MIT）
 ├── THIRD_PARTY_LICENSES.md   # 启动器、字体与原版游戏版权声明
-├── games/                    # 19 款 SoM 游戏说明、手册与预览图
+├── games/                    # 22 款 SoM 游戏说明、手册与预览图
 ├── bonus/
 │   └── maleficia/            # 附赠作品 Maleficia 说明文档
 └── releases/                 # Release 校验清单（安装包在 Releases 页面下载）
@@ -97,6 +103,6 @@ sword-of-moonlight-zh/
 
 - **原版引擎与作品**：*Sword of Moonlight* 引擎与 *King's Field* 版权归 FromSoftware, Inc. 所有；各社区作品及 *Maleficia -Nekomimi's Field-* 版权归各自独立作者所有。
 - **启动器与兼容组件**：[Sword of Moonlight 社区](https://www.swordofmoonlight.com/how-to-play/)（Sword Master v1.2.1.0、DDrawCompatForSoM 等）。
-- **汉化制作**：[@worldwordsziv-a11y](https://github.com/worldwordsziv-a11y)（由 GPT 制作，Gemini 协助整理发布）。
+- **汉化制作**：[@worldwordsziv-a11y](https://github.com/worldwordsziv-a11y)（由 GPT 与 Gemini 制作并整理发布）。
 
 详细第三方许可见 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)，本项目原创文档采用 [MIT License](LICENSE)。
