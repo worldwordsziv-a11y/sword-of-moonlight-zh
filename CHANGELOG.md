@@ -1,5 +1,9 @@
 # 更新日志 (Changelog)
 
+## 2026-12-23 — 新增《希望未至》（合计 23 款 SoM + 1 款附赠）
+- 新增 **Hope Deferred《希望未至》**（`HopeDeferred-ZH-v2.0.exe`）
+- 同步更新全局 `SHA256SUMS.txt` 与 Release 附件。
+
 ## 2026-12-22 — 补充 3 款新作补丁（合计 22 款 SoM + 1 款附赠）
 - 新增 **Moratheia 2.1《莫拉西亚》**（`Moratheia-2.1-ZH-v1.0.exe`）
 - 新增 **Reign v1.01《王权》**（`Reign-1.01-ZH-v1.0.exe`）

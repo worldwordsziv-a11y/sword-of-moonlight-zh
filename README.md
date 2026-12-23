@@ -1,11 +1,11 @@
 # Sword of Moonlight（月光大剑引擎）游戏简体中文汉化合集
 
 [![Release](https://img.shields.io/github/v/release/worldwordsziv-a11y/sword-of-moonlight-zh?style=flat-square)](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases)
-[![Patches](https://img.shields.io/badge/Patches-22%20SoM%20%2B%201%20Bonus-2EA44F?style=flat-square)](#补丁下载清单共-23-款)
+[![Patches](https://img.shields.io/badge/Patches-23%20SoM%20%2B%201%20Bonus-2EA44F?style=flat-square)](#补丁下载清单共-24-款)
 [![Launcher](https://img.shields.io/badge/Launcher-Sword%20Master%20v1.2.1.0%20%2B%20DDrawCompat-0078D6?style=flat-square)](#安装必读)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-> FromSoftware **Sword of Moonlight（月光大剑引擎）** 社区游戏简体中文汉化补丁合集（共 22 款 SoM 引擎游戏 + 1 款附赠作品）。
+> FromSoftware **Sword of Moonlight（月光大剑引擎）** 社区游戏简体中文汉化补丁合集（共 23 款 SoM 引擎游戏 + 1 款附赠作品）。
 > 本仓库与 Releases **不包含任何原版游戏本体**，原版游戏请前往 [Sword of Moonlight Games](https://www.swordofmoonlight.com/games/) 自行下载。
 
 ---
@@ -22,16 +22,17 @@
 > - **备份与撤回**：安装时会自动备份原版文件（请保留游戏目录下的备份文件夹），如需还原，关闭游戏后再次运行同一补丁点击 **「撤回汉化」** 即可。
 > - **无需 SOM 启动器的例外**：
 >   - **`Lunacid – Tears of the Moon`《月下之癫：月之泪》**：**仅适用于 Steam 版本**，安装后直接通过 Steam 或 `GAME.EXE` 启动，无需 SOM 启动器。
+>   - **`Hope Deferred`《希望未至》**：直接通过 Steam 或游戏主程序启动，无需 SOM 启动器。
 >   - **`Reign v1.01`《王权》**：自带 `Sealed Sword Stone.exe` 启动器，直接运行补丁安装即可。
 >   - **`Maleficia -Nekomimi's Field-`**（附赠）：非 SoM 引擎，无需 SOM 启动器。
 
 ---
 
-## 📦 补丁下载清单（共 23 款）
+## 📦 补丁下载清单（共 24 款）
 
 > 点击表格中的补丁文件名即可直接下载，完整校验值见 [`SHA256SUMS.txt`](SHA256SUMS.txt)。
 
-### 一、Sword of Moonlight 引擎游戏（22 款）
+### 一、Sword of Moonlight 引擎游戏（23 款）
 
 | # | 游戏名称 | 补丁直链下载 | 说明与预览 |
 | :-: | :--- | :--- | :---: |
@@ -57,6 +58,7 @@
 | 20 | **Moratheia 2.1**《莫拉西亚》 | [`Moratheia-2.1-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Moratheia-2.1-ZH-v1.0.exe) | [说明](games/moratheia/README.md) |
 | 21 | **Reign v1.01**《王权》 | [`Reign-1.01-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Reign-1.01-ZH-v1.0.exe) | [说明](games/reign/README.md) |
 | 22 | **Lunacid – Tears of the Moon**《月下之癫：月之泪》（仅限 Steam 版） | [`LunacidTearsOfTheMoon-Steam-ZH-v1.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/LunacidTearsOfTheMoon-Steam-ZH-v1.0.exe) | [说明](games/lunacid-tears-of-the-moon/README.md) |
+| 23 | **Hope Deferred**《希望未至》 | [`HopeDeferred-ZH-v2.0.exe`](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/HopeDeferred-ZH-v2.0.exe) | [说明](games/hope-deferred/README.md) |
 
 ### 二、附赠作品（非 SoM 引擎，无需 SOM 启动器）
 
@@ -91,7 +93,7 @@ sword-of-moonlight-zh/
 ├── CHANGELOG.md              # 版本更新日志
 ├── LICENSE                   # 本项目原创文档与脚本许可（MIT）
 ├── THIRD_PARTY_LICENSES.md   # 启动器、字体与原版游戏版权声明
-├── games/                    # 22 款 SoM 游戏说明、手册与预览图
+├── games/                    # 23 款 SoM 游戏说明、手册与预览图
 ├── bonus/
 │   └── maleficia/            # 附赠作品 Maleficia 说明文档
 └── releases/                 # Release 校验清单（安装包在 Releases 页面下载）
