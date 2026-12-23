@@ -73,7 +73,7 @@
 
 | King's Field（隶书标题） | Ex Libris《藏书铭》 |
 | :---: | :---: |
-| ![King's Field](games/kings-field/previews/KingsField-隶书标题预览.png) | ![Ex Libris](games/ex-libris/previews/汉化菜单预览.png) |
+| ![King's Field](games/kings-field/previews/KingsField-隶书标题预览.png) | ![Ex Libris](games/ex-libris/previews/opening_preview.png) |
 
 | Diadem of Maunstraut 1.41 | The Tower of Babel 1.03 |
 | :---: | :---: |
