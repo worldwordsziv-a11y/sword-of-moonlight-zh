@@ -7,3 +7,6 @@
 
 1. 关闭游戏及 `config.exe`，运行 `Maleficia-ZH-v1.0.exe`，选择包含 `maleficia.exe` 的目录，点击 **「安装汉化」**（需预留约 800 MB 临时重建空间）。
 2. 安装时会自动备份原版文件至 `.Maleficia.zh-CN.backup`，如需还原，关闭游戏后再次运行同一补丁点击 **「撤回汉化」**。
+
+## 预览
+![标题画面预览](previews/title.png)
