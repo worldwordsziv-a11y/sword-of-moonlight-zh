@@ -1,4 +1,4 @@
-# Berserker《狂战士》简体中文汉化补丁
+# Berserker《狂战士传说》简体中文汉化补丁
 
 - **下载补丁**：[Berserker-ZH-v1.0.exe](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Berserker-ZH-v1.0.exe)
 

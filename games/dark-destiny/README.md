@@ -1,4 +1,4 @@
-# Dark Destiny 1.07《黑暗命运》简体中文汉化补丁
+# Dark Destiny 1.07《国王密令：黑暗宿命》简体中文汉化补丁
 
 - **下载补丁**：[DarkDestiny-1.07-ZH.exe](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/DarkDestiny-1.07-ZH.exe)
 

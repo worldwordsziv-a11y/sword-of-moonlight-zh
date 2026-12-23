@@ -1,4 +1,4 @@
-# Bane of Oakenshade 2.3《橡荫之祸》简体中文汉化补丁
+# Bane of Oakenshade 2.3《橡影之祸》简体中文汉化补丁
 
 - **下载补丁**：[BaneOfOakenshade-2.3-ZH.exe](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/BaneOfOakenshade-2.3-ZH.exe)
 - **中文手册**：[查看中文手册](docs/中文操作说明.md)
