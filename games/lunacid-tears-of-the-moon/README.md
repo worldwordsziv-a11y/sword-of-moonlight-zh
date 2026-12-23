@@ -11,5 +11,4 @@
 4. 如需恢复英文原版，关闭游戏后再次运行补丁点击 **「还原英文原版」** 即可。
 
 ## 预览
-![界面与贴图预览](previews/localized_bmps_preview.png)
 ![中文手册预览](previews/manual_zh_preview.png)

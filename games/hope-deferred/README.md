@@ -11,4 +11,4 @@
 4. 如需恢复英文原版，关闭游戏后再次运行补丁点击 **「还原英文原版」** 即可。
 
 ## 预览
-![标题与界面预览](previews/new_bmps_preview.png)
+![标题画面预览](previews/hope-deferred-title.png)

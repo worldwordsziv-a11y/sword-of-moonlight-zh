@@ -9,4 +9,4 @@
 4. 安装时会自动备份原版文件至游戏目录下的 `_cn_backup\`，如需还原，关闭游戏后再次运行同一补丁点击 **「还原英文原版」**。
 
 ## 预览
-![菜单预览](previews/sheet_menu.png)
+![标题画面预览](previews/moratheia-title.png)

@@ -10,5 +10,4 @@
 4. 安装时会自动备份原版文件（请保留游戏目录下的备份文件夹），如需还原，关闭游戏后再次运行同一补丁点击 **「撤回汉化」**。
 
 ## 预览
-![Trismegistus-ZH-title](previews/Trismegistus-ZH-title.png)
-![Trismegistus-ZH-upgrade-preview](previews/Trismegistus-ZH-upgrade-preview.png)
+![界面与升级提示预览](previews/Trismegistus-ZH-upgrade-preview.png)
