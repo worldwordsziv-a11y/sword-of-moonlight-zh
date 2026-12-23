@@ -20,10 +20,11 @@
 > - **推荐使用同版本纯净启动器**：[Sword-of-Moonlight-Game-Launcher.rar（GitHub 直链）](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Sword-of-Moonlight-Game-Launcher.rar) ｜ [百度网盘备用分流](https://pan.baidu.com/s/1kn5JNUoHVDEcZBRurKfEDg?pwd=rt3a)（提取码：`rt3a`）
 > - 社区官网页面：[swordofmoonlight.com/how-to-play/](https://www.swordofmoonlight.com/how-to-play/)（官网新版启动器可能导致 `GAME.EXE` 哈希不匹配；若遇校验失败，请换用上方同版本启动器）。
 > - **备份与撤回**：安装时会自动备份原版文件（请保留游戏目录下的备份文件夹），如需还原，关闭游戏后再次运行同一补丁点击 **「撤回汉化」** 即可。
-> - **无需 SOM 启动器的例外**：
+> - **部分作品获取与启动补充**：
+>   - **`Ex Libris`《藏书铭》**：可前往 [Steam 免费下载](https://store.steampowered.com/app/2894540/Ex_Libris/)（或 [官网页面](https://www.swordofmoonlight.com/games/ex-libris/)），将游戏目录移入 SOM 启动器的 `SoM Games` 文件夹，先用启动器选 `DDrawCompat` 启动一次后再打 `ExLibris-ZH-v1.0.exe`。
 >   - **`Lunacid – Tears of the Moon`《月下之癫：月之泪》**：**仅适用于 Steam 版本**，安装后直接通过 Steam 或 `GAME.EXE` 启动，无需 SOM 启动器。
 >   - **`Hope Deferred`《希望未至》**：直接通过 Steam 或游戏主程序启动，无需 SOM 启动器。
->   - **`Reign v1.01`《王权》**：自带 `Sealed Sword Stone.exe` 启动器，直接运行补丁安装即可。
+>   - **`Reign v1.01`《王权》**：原版见 [官网直达页](https://www.swordofmoonlight.com/games/reign/)；自带 `Sealed Sword Stone.exe` 启动器（需 **.NET 9.0 x86 Desktop Runtime**），无需 SOM 启动器，直接运行补丁安装即可。
 >   - **`Maleficia -Nekomimi's Field-`**（附赠）：非 SoM 引擎，无需 SOM 启动器。
 
 ---
