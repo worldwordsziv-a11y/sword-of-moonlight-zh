@@ -1,6 +1,7 @@
 # Maleficia -Nekomimi's Field-《恶咒－猫耳的领域－》简体中文汉化补丁
 
 - **下载补丁**：[Maleficia-ZH-v1.0.exe](https://github.com/worldwordsziv-a11y/sword-of-moonlight-zh/releases/download/v0.1.0/Maleficia-ZH-v1.0.exe)
+- **原版获取**：[Internet Archive（互联网档案馆）](https://archive.org/details/maleficia_202307)（SoM 官网无收录）
 
 ## 安装与撤回
 > 附赠作品（非 SoM 引擎），**无需经过 SOM 启动器**。

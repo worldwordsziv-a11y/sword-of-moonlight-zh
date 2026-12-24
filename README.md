@@ -25,7 +25,7 @@
 >   - **`Lunacid – Tears of the Moon`《月下之癫：月之泪》**：**仅适用于 Steam 版本**，安装后直接通过 Steam 或 `GAME.EXE` 启动，无需 SOM 启动器。
 >   - **`Hope Deferred`《希望未至》**：直接通过 Steam 或游戏主程序启动，无需 SOM 启动器。
 >   - **`Reign v1.01`《王权》**：原版见 [官网直达页](https://www.swordofmoonlight.com/games/reign/)；自带 `Sealed Sword Stone.exe` 启动器（需 **.NET 9.0 x86 Desktop Runtime**），无需 SOM 启动器，直接运行补丁安装即可。
->   - **`Maleficia -Nekomimi's Field-`**（附赠）：非 SoM 引擎，无需 SOM 启动器。
+>   - **`Maleficia -Nekomimi's Field-`《恶咒－猫耳的领域－》**（附赠）：SoM 官网无收录，原版见 [Internet Archive（互联网档案馆）](https://archive.org/details/maleficia_202307)；非 SoM 引擎，无需 SOM 启动器。
 
 ---
 
